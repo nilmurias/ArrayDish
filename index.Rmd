@@ -1,0 +1,1099 @@
+---
+title: "Our cooking Book"
+subtitle: "Plates we can cook together"
+author:
+  name: "Nil & Núria"
+output:
+  html_document: 
+    toc: true
+    toc_float: true
+    number_sections: true
+  pdf_document:
+    toc: true
+ 
+urlcolor: blue
+linkcolor: blue
+---
+
+# Pasta Carbonara {#sec:Carbonara}
+
+**Ingredients**
+
+-   2 rovells d'ou
+
+-   1 ou sencer
+
+-   1 ceba
+
+-   Entre 150 i 200 grams de guanciale
+
+-   200 grams de pasta (macarrons)
+
+-   100 grams de parmesà ratllat
+
+**Elaboració**
+
+1.  Talla el guanciale a tires i cuina'l en una paella fins que estigui ben daurat (golden brown).
+
+2.  Retira el guanciale de la paella i reserva'l, guardant també tota la grassa que hagi deixat.
+
+3.  Deixa una mica de grassa del guanciale a la paella i sofregeix-hi la ceba tallada a daus fins que també quedi daurada.
+
+4.  Mentrestant, posa a bullir l'aigua i cou els macarrons com de costum; recorda reservar una mica d'aigua de cocció.
+
+5.  En un bol, barreja els dos rovells d'ou i l'ou sencer amb el parmesà ratllat, com si fessis una truita.
+
+6.  Afegeix a la mescla una mica de la grassa reservada del guanciale per donar-li més gust.
+
+7.  Incorpora també una petita quantitat d'aigua de cocció dels macarrons i barreja bé.
+
+8.  Quan la pasta estigui cuita, escorre-la i torna-la a posar a l'olla.
+
+9.  Afegeix la salsa carbonara als macarrons juntament amb una mica més d'aigua de cocció i remena fins que quedi cremosa.
+
+10. Incorpora finalment la ceba i el guanciale ja cuinats, barreja bé i serveix immediatament.
+
+\pagebreak
+
+# [Calamares Encebollados](https://youtube.com/shorts/yyPG8vcZ2I8?is=2KN8rQCZXkT9pSya)
+
+**Ingredients**
+
+-   4u cebollas
+
+-   4u dientes de ajo
+
+-   2u hojas de laurel
+
+-   2u cayenas
+
+-   500gr calamar
+
+-   500ml fumet
+
+-   1u cucharada de tomate concentrado
+
+-   Aceite de oliva virgen extra
+
+-   Sal y pimienta
+
+**Eleboració**
+
+1.  Cortar la cebolla a juliana y el ajo láminado
+
+2.  En una olla en abundante aceite rehogar la cebolla y el ajo
+
+3.  Añadir el laurel y las cayenas
+
+4.  Cuando la cebolla esté bien dorada, añadir el fumet y seguidamente los calamares
+
+5.  Añadir una cucharada de tomate concentrado
+
+6.  Cocina unos 15 minutos a fuego medio hasta que se haya reducido el caldo y tenga textura de salsa
+
+7.  Último paso, emplatar y disfrutar de este platazo
+
+# Llenties {#sec:Llenties}
+
+**Ingredients**
+
+-   ingredient1
+
+# Sopa de Ceba {#sec:Sopa_Ceba}
+
+**Ingredients**
+
+-   4u cebolla
+
+-   6u chalotas
+
+-   2u dientes de ajo
+
+-   1L caldo de cocido o verduras
+
+-   Pan
+
+-   Queso Gruyere
+
+-   30gr mantequilla
+
+-   Aceite de oliva virgen extra
+
+-   Sal y pimienta
+
+-   Orégano seco
+
+**Elaboració**
+
+1.  Corta la cebolla y la chalota en juliana
+
+2.  En una olla añade la mantequilla y un poco de aceite de oliva virgen extra, pon la cebolla y la chalota a rehogar
+
+3.  Pica el ajo bien fino y añade a la cebolla
+
+4.  Cuando la cebolla esté bien caramelizada, vierte el caldo y deja cocinar 10 minutos a fuego mínimo
+
+5.  Corta el pan a dados grande, pon el pan en una bandeja con aceite de oliva virgen extra y pimienta negra, lleva al horno 5 minutos a 250 grados o hasta que esté bien tostado
+
+6.  Ralla el queso gruyere y reserva
+
+7.  Emplatar la sopa, pon el pan y el queso por encima y lleva al horno 5 minutos a 250 grados
+
+8.  Último paso, añade orégano seco y a disfrutar de este delicioso plato
+
+# Puré {#sec:Puré}
+
+**Ingredients 6-8 raccions**
+
+-   2 patates
+
+-   3 cebes
+
+-   1 kilo de pastanaga
+
+-   1 carbasonet
+
+-   1l caldo verdures
+
+-   150g nata de cuinar
+
+**Elaboració**
+
+1.  Pela i talla totes les hortalíses i rehogalas amb oli i mantega.
+
+2.  Passats uns 15 minuts, afegeix el caldo i a fer xup-zup.
+
+3.  Quan la verdura s'hagi estovat, afegim la nata i triturem.
+
+# Arrós al Curri {#sec:Arrós Curi}
+
+**Ingredients 2 raccions**
+
+-   190g d'arrós
+
+-   1 ceba
+
+-   1 pot de llet de coco.
+
+-   Curri (entre poc i massa)
+
+-   250g aprox. pollastre
+
+-   Tomaquet fregit (una mica)
+
+**Elaboració**
+
+1.  Bullim l'arrós
+
+2.  Piquem la ceba i la dorem o saltejem (el que vulguis) en una paella. Quan hagi caramelitzat, retirem i reservem.
+
+3.  Tallem el pollastre a daus i el dorem.
+
+4.  Hi afegim la ceba, un rajolinet de tomaquet fregit i el curri (fent com una mena de pasta) i integrem.
+
+5.  Aboquem la llet de coco. Barregem, i deixem reduir.
+
+6.  Posar l'arrós.
+
+# Lassanya d'alberginia i carbassó {#sec:Lassanya}
+
+**Ingredients**
+
+1.  Albergínia (1 de gran o 2 de petites)
+
+2.  Carabassó (1 de gran o 2 de petits)
+
+3.  1 Mozzarella
+
+4.  Mozzarella rallada.
+
+5.  Tomaquet fregit.
+
+**Elaboració**
+
+1.  Preparem les verdures. Agafem l'albergínia i, amb el pelador, traiem algunes parts de la pela exterior per reduir-ne l'amargor. La partim per la meitat (segons la forma) i la laminem en làmines d'uns 0,5 cm de gruix. Fem el mateix amb el carbassó, però sense treure-li la pela, laminant-lo també a uns 0,5 cm.
+
+2.  Salem les làmines d'albergínia i carbassó perquè deixin anar l'aigua i les deixem reposar uns 5 minuts. Tot seguit, les passem per la paella amb el foc fort, cuinant-les una a una durant aproximadament 2,5--3 minuts per tanda, segons el punt de cocció desitjat.
+
+3.  Muntem el pastisset. En una safata rectangular, posem un xorrito de tomàquet fregit a la base. Afegim una capa d'albergínia cobrint tota la superfície. Laminem la mozzarella fresca i la passem breument per la paella, a foc suau, perquè perdi una mica d'aigua sense arribar a fondre's. Col·loquem 3 o 4 trossos de mozzarella sobre l'albergínia i hi afegim un altre xorrito de tomàquet. A continuació, posem una capa de carbassó i repetim el procés de mozzarella i tomàquet. Anem alternant capes fins a acabar les verdures, idealment fent-ne 3 o 4.
+
+4.  Acabem el plat posant tomàquet i mozzarella ratllada a l'última capa de verdures (i, si es vol, algun altre formatge). Introduïm la safata al forn i gratinem durant uns 10--15 minuts a 200 C.
+
+# [Puré de patates amb ragú de bolets](https://www.instagram.com/reel/Cnbk0Wwhbw9/?igsh=a2N2YWc0YjZwNW5m) {#sec:Pure bolets}
+
+**Ingredients**
+
+-   300 grams de setes variades (shiitake, portobello, ostra, shimeji)
+
+-   4 cucharadas de salsa de soja
+
+-   Aceite de oliva virgen extra
+
+-   Sal y pimienta
+
+-   1 cebolla
+
+-   Medio vaso de vino tinto
+
+-   30 gramos de mantequilla
+
+-   1 cucharada de harina
+
+-   500 mililitros de caldo de verduras o carne
+
+-   1 cucharada de miso (opcional)
+
+**Elaboració**
+
+1.  Aliña las setas con aceite de oliva, salsa de soja, sal y pimienta, y ásalas al horno durante 30 minutos a 180 grados.
+
+2.  Pocha la cebolla con un poco de sal; cuando esté blanda, añade las setas asadas, el vino tinto y deja reducir.
+
+3.  En la misma olla, funde la mantequilla y añade la harina; cocínala durante unos 3 minutos removiendo constantemente.
+
+4.  Incorpora el caldo poco a poco y deja cocer durante unos 30 minutos, hasta que la salsa reduzca.
+
+5.  Si lo deseas, añade el miso disuelto en un poco de agua para potenciar el sabor umami.
+
+6.  Sirve el plato acompañado de patatas.
+
+# [Pollo a la Mostaza](https://youtube.com/shorts/sG14ctN1bu8?is=8XNgWnzLISDrCPaM) {#sec:Pollo_Mostaza}
+
+**Ingredientes**
+
+-   4u pollo contramuslo
+
+-   2u cebolla
+
+-   100gr champiñones
+
+-   100ml vino blanco
+
+-   1u cucharada mostaza en grano
+
+-   1u cucharada mostaza
+
+-   1u cucharada miel
+
+-   500ml caldo de carne o agua
+
+-   150ml nata
+
+-   Aceite de oliva virgen extra
+
+-   Sal y pimienta negra
+
+![image](polloMost.jpg){width="\\linewidth"}
+
+**Elaboración**
+
+1.  Sella el pollo en la sartén con aceite de oliva por ambos lados y reserva
+
+2.  En la misma sartén pon a rehogar la cebolla bien picada.
+
+3.  Cuando la cebolla este dorada, añade los champiñones y deja cocinar 2 minutos
+
+4.  Vierte el vino blanco y deja reducir el alcohol
+
+5.  Añade las mostazas y la miel e integra bien
+
+6.  Pon de nuevo el pollo en la sartén, añade el caldo de carne y deja cocinar 10 minutos
+
+7.  Pasado el timepo, vierte la nata y deja reducir la salsa 5 minutos más, rectifica de sal y pimienta si fuera necesario
+
+8.  Quan t'hagis cansat d'esperar que es reduexi i vegis que no ha canviat la consistència, pots fer el següent:
+
+    -   Retira i reserva el pollaste.
+
+    -   En un bol o got a part, barreja una mica de nata de cuinar i una culleradeta de maizena.
+
+    -   Quan s'hagi integra bé, tira-ho a la salsa i espera a que especi.
+
+# Pasta amb pera i gorgonzola {#sec:Pasta Pera}
+
+**Ingredientes**
+
+-   2 peras maduras
+
+-   100 g de queso gorgonzola
+
+-   1 puñado de almendras (mejor que las nueces)
+
+-   250 ml de nata para cocinar
+
+-   1 cucharada de philadelphia
+
+-   Una cucharadita de miel
+
+-   Pimienta
+
+**Elaboración**
+
+1.  Pelar i cortar la pera
+
+2.  Caramelizar las peras con un poquito de mantequilla i miel.
+
+3.  Una vez este, las sacamos y rn la misma sartén ponemos a fundir la gorgonzola. Le añadimos nata y queso crema.
+
+4.  Añadimos una parte de las almendras y un poquito de pera i salteamos con sal y pimienta.
+
+5.  Cocer la pasta y añadir a la salsa cuando este lista.
+
+# Porros amb sobrassada i burrata {#sec:Porros}
+
+**Ingredients**
+
+-   Uns 400g de porros.
+
+-   100g de sobrassada.
+
+-   1 Burrata.
+
+-   1 Grapat d'ametlles.
+
+-   Mel.
+
+**Elaboració**
+
+1.  Tallar els porros longitudinalment.
+
+2.  Posel's en una safata de forn untada amb una mica d'oli.
+
+3.  Afegeix-hi un bon raig d'oli per sobre i salpebre'ls.
+
+4.  Colocal's amb la part tallada cap avall i cou-los 30 minuts, fins que estiguin daurats i tendres.
+
+5.  Mentre es couen, prepara sobrassada: esmicola-la i daura-la e una paella; reserva-la.
+
+6.  Pica les ametlles i el julivert.
+
+7.  Sobre els porros, trenca la burrata amb les mans i reperteix-hi la sobressada.
+
+8.  Afegeix-hi un raig d'oli, pebre, ametlles, julivert i un toc de mel.
+
+# Arrós amb Verdures {#sec:Arrós Verdura}
+
+**Ingredients**
+
+-   185 g d'arrós.
+
+-   400g de carabssó.
+
+-   250g de pollastre.
+
+-   1 Safata de xampinyons / bolets.
+
+-   ceba (opcional)
+
+-   Xorro de salsa de soja
+
+**Elaboració**
+
+1.  Tallar les verdures i el pollastre
+
+2.  Cuinar a foc lent les verdures i el pollastre.
+
+3.  Bullir l'arròs.
+
+4.  Barrejar-ho tot amb un mateix recipient i incorporar-hi una mica de soja fins que l'arròs canviï de color.
+
+# Cremós de formatge amb salmó i olives {#sec:crem_form_}
+
+**Ingredients**
+
+-   75g de ricotta.
+
+-   50g de feta.
+
+-   50g de philadelphia.
+
+-   Ratlladura d'una llimonas.
+
+-   Suc de mitja llimona.
+
+-   1 gra d'all petit.
+
+-   Sal i pebre negre al gust.
+
+-   100g de salmo fumat.
+
+-   Carbasso laminat.
+
+-   Tomaque Cherry.
+
+-   Array de olives rares.
+
+-   Especies.
+
+-   Oli d'oliva.
+
+**Elaboracio**
+
+1.  Tritura l'all al prcessador.
+
+2.  Agefeix-hi ricotta, feta, philadelphia, i ratlladura i suc de llimona juntament amb la ratlladura de llimona. Tritura-ho fins que quedy bastant suau. Salpebra-ho al gust.
+
+3.  Coloca la crema en un plat o safata de servir i escamp-la de manera uniform.
+
+4.  agrega-hi la cobertura, colocant el salmo fumat per sobre.
+
+5.  Afegeix-hi el carbasso, tomaquets cherry i olives.
+
+6.  Ruixa-ho amb oli d'oliva i decora-ho amb herbes fresques.
+
+7.  Condimenta-ho amb les especies seques.
+
+# Filet de Porc Marinat {#sec:FiletMarinat}
+
+**Ingredients**
+
+-   Mostaza en gra
+
+-   Oli
+
+-   Mostaza antiga
+
+-   Vinagre de modena
+
+-   Mel, No Gaire.
+
+**Elaboracio**
+
+1.  Barrejar-ho tot.
+
+# [Alitas de Pollastre](https://youtube.com/shorts/pnJrVV7qEAg?is=r12zMk76_JuRM1VD) {#sec:alitas}
+
+**Ingredients**
+
+Ingredients Marinar
+
+-   Alitas de pollastre
+
+-   All amb pol
+
+-   Pimenton dolç
+
+-   Pimenton pocant
+
+-   Pebre
+
+-   Salt
+
+-   Oli
+
+Ingredients Salsa
+
+-   Mantequilla 1tbsp
+
+-   1 All picat
+
+-   4 tbsp de mel
+
+-   4 tbsp salsa bbq
+
+-   2 tsp suc de llimona
+
+-   Salt al gust
+
+-   2 tbsp aigua.
+
+**Elaboració**
+
+1.  Marinar les alitas amb els ingredients
+
+2.  Coure al forn a 200°C minim 25
+
+3.  En un casso, desfem la mantequeilla (foc baix siusplau) i hi afegim l'all picat. Esperem que es dori una mica i hi afegim la resta d'ingredients.
+
+4.  ho integrem tot.
+
+5.  Barrejem amb les alitas
+
+6.  Voilà
+
+# [Pollastre amb Verdures al Forn](https://youtube.com/shorts/GVhrlxla9mw?is=13aUWZUNBaNWtA4V) {#sec:PollForn}
+
+**Ingredients**
+
+-   4 cuixes de pollastre
+
+-   3 cebes
+
+-   3 pastanagues
+
+-   4 tomàquets
+
+-   6 grans d'all
+
+-   6 xampinyons portobello
+
+-   2 fulles de llorer
+
+-   500 ml de brou de pollastre o de carn
+
+-   100 ml de vi blanc
+
+-   Oli d'oliva verge extra
+
+-   Sal i pebre
+
+**Elaboració**
+
+1.  Salpebra les cuixes de pollastre per ambdós costats i reserva-les.
+
+2.  Talla les cebes, les pastanagues i els tomàquets de manera grossa.
+
+3.  En una safata de forn, afegeix totes les verdures tallades, els alls, el llorer i les cuixes de pollastre amb la pell cap avall.
+
+4.  Aboca el brou de pollastre i un bon raig d'oli d'oliva verge extra.
+
+5.  Introdueix la safata al forn durant 45 minuts a 180 graus.
+
+6.  Mentrestant, talla els xampinyons a quarts i salteja'ls a foc fort en una paella amb oli d'oliva verge extra, sal i pebre. Reserva'ls.
+
+7.  Quan hagi passat el temps de forn, retira la safata, gira les cuixes de pollastre i afegeix el vi blanc.
+
+8.  Torna a posar la safata al forn durant 45 minuts més a 200 graus.
+
+9.  Finalment, quan el pollastre estigui ben tendre i daurat, retira la safata del forn, emplata i gaudeix d'aquest plat espectacular.
+
+# Pasta amb pesto de pistatxo i carbassó {#sec:PastaPistatxo}
+
+**Ingredients**
+
+1.  Pasta curta (fusilli, penne, trofie\...) (per a 4 persones)
+
+2.  Pistatxos
+
+3.  Formatge parmesà
+
+4.  Ricotta
+
+5.  Sal i pebre
+
+6.  Oli d'oliva verge extra (AOVE)
+
+7.  Llimona
+
+8.  Carbassó
+
+**Elaboració**
+
+1.  Comencem preparant el pesto. Triturem els pistatxos amb el parmesà, la ricotta, un bon raig d'oli d'oliva, el suc de llimona, sal i pebre fins a obtenir una salsa homogènia. Ajustem al gust.
+
+2.  Coem la pasta en aigua abundant amb sal fins que estigui al dente.
+
+3.  Tallem el carbassó en làmines fines i el saltegem en una paella amb un raig d'AOVE i unes gotes de llimona fins que quedi tendre.
+
+4.  Quan la pasta estigui a punt, la barregem amb el pesto i hi afegim una mica de l'aigua de cocció per emulsionar la salsa.
+
+5.  Incorporem el carbassó saltejat i barregem bé.
+
+6.  Per emplatar, hi ratllem parmesà per sobre, afegim pistatxos picats i una mica de ratlladura de llimona.
+
+# Mandonguilles amb salsa {#sec:mandonguilles_salsa}
+
+**Ingredients**
+
+-   Mandonguilles (ja preparades)
+
+-   1 ceba gran
+
+-   1 culleradeta d'oli d'all i julivert
+
+-   200 ml de vi negre de qualitat
+
+-   1 culleradeta de tomàquet concentrat
+
+-   Brou de carn (o aigua) fins a cobrir
+
+-   Oli d'oliva verge extra (AOVE)
+
+**Elaboració**
+
+1.  En una olla amb una mica d'AOVE, segella les mandonguilles a foc fort fins que estiguin daurades per fora. Retira-les i reserva-les.
+
+2.  A la mateixa olla, afegeix la ceba tallada en juliana i cuina-la a foc mitjà fins que estigui tova i agafi color. Això ajudarà a desenganxar els sucs de la carn del fons.
+
+3.  Afegeix el vi negre i desglassa el fons de l'olla. Deixa coure uns minuts fins que l'alcohol s'evapori i el líquid es redueixi.
+
+4.  Incorpora la culleradeta d'oli d'all i julivert i cuina-ho durant 1-2 minuts.
+
+5.  Afegeix el tomàquet concentrat i torna a posar les mandonguilles a l'olla. Cuina-ho tot junt durant 2-3 minuts perquè s'integrin els sabors.
+
+6.  Aboca brou de carn (o aigua) fins a cobrir les mandonguilles i deixa coure a foc mitjà durant 10-12 minuts, sense tapar.
+
+7.  Retira les mandonguilles i deixa reduir la salsa uns minuts més fins que tingui la textura desitjada.
+
+8.  Opcionalment, tritura la salsa per obtenir una textura més fina.
+
+9.  Torna a incorporar les mandonguilles a la salsa i cuina 2-3 minuts més per escalfar-les abans de servir.
+
+# [Pasta amb tomàquet i espinacs](https://youtube.com/shorts/vhgLN0csIgQ?is=nuaWFu2x7bPERHEy)
+
+## Ingredients {#ingredients .unnumbered}
+
+-   7 tomàquets frescos
+
+-   1 ceba groga, picada
+
+-   3 grans d'all sers
+
+-   2--3 cullerades de sofregit d'oli d'oliva
+
+-   1 cullerada de concentrat de tomàquet
+
+-   1 grapat d'espinacs frescos
+
+-   2 dl (una mica menys d'1 tassa) de crema de llet (nata líquida per cuinar)
+
+-   2 dl de formatge parmesà ratllat
+
+-   Sal, al gust
+
+-   Pebre negre, al gust
+
+-   Pebre vermell dolç, al gust
+
+-   Julivert fresc, per guarnir
+
+-   Pasta a escollir
+
+## Elaboració {#elaboració .unnumbered}
+
+1.  Escalfu l'oli d'oliva en una paella gran.
+
+2.  Talleu la part superior dels tomàquets i col·loqueu-los amb la part tallada cap avall a la paella. Afegiu la ceba picada i els grans d'all sers al centre de la paella.
+
+3.  Tapeu la paella amb una tapa i cuineu-ho a foc mitjà durant uns 10 minuts, fins que els tomàquets estiguin tous.
+
+4.  Retireu la pell dels tomàquets i llenceu-la. Aixafeu els tomàquets directament a la paella.
+
+5.  Afegiu el concentrat de tomàquet i remeneu-ho bé.
+
+6.  Condimenteu amb sal, pebre negre i pebre vermell dolç.
+
+7.  Afegiu els espinacs i cuineu-ho fins que es s'estovin.
+
+8.  Aboqueu-hi la crema de llet i deixeu que la salsa faci xup-xup a foc lent durant uns minuts.
+
+9.  Mentrestant, cuineu la pasta seguint les instruccions del paquet.
+
+10. Afegiu la pasta cuita a la salsa i remeneu-ho fins que quedi ben coberta.
+
+11. Afegiu-hi el formatge parmesà ratllat i barregeu-ho fins que quedi cremós i ben combinat.
+
+12. Acabeu el plat amb julivert fresc i serviu-ho immediatament.
+
+# [Woke amb verdures](https://youtube.com/shorts/tVwH-8zUgak?is=ildnR629cMaxCHXb)
+
+## Ingredients {#ingredients-1 .unnumbered}
+
+-   200 g de fideus
+
+-   1 ceba
+
+-   1 pastanaga
+
+-   100 g de xampinyons
+
+-   1/2 col xinesa
+
+-   300 g de contracuixa de pollastre
+
+-   Oli d'oliva verge extra
+
+-   Sal i pebre
+
+-   Ous
+
+## Per a la salsa {#per-a-la-salsa .unnumbered}
+
+-   3 cullerades de quètxup
+
+-   1 cullerada de salsa Perrins
+
+-   6 cullerades de salsa de soia
+
+-   2 cullerades de salsa d'ostres
+
+## Elaboració {#elaboració-1 .unnumbered}
+
+1.  Tallem el pollastre a trossos i el cuinem en una paella amb una mica de sal i pebre fins que estigui ben daurat.
+
+2.  Mentre el pollastre es va fent, tallem la ceba i la pastanaga a juliana (trossos molt fins). Fem el mateix amb la resta de verdures, com ara el pebrot.
+
+3.  Afegim totes les verdures a la paella amb el pollastre i deixem que es cuinin conjuntament.
+
+4.  Paral·lelament, posem a bullir aigua i coem els fideus segons les indicacions.
+
+5.  Mentre es couen els fideus, preparem la salsa tal com s'ha descrit prèviament.
+
+6.  Un cop els fideus estan cuits, els afegim a la paella amb el pollastre i les verdures.
+
+7.  Incorporem la salsa a la paella i barregem bé tots els ingredients perquè quedin ben integrats.
+
+8.  Finalment, emplatem i servim.
+
+# Espinacs a la crema
+
+**Ingredients**
+
+-   1 ceba
+
+-   300 grs d'espinacs.
+
+-   Uns 100-150 grs nata de cuinar
+
+-   Mozarella rallada -- a ull.
+
+-   Formatge de cabra i requefort (opcional)
+
+**Elaboració**
+
+1.  Picar una ceba.
+
+2.  Pochar la ceba.
+
+3.  Un cop tendre, a poc a poc, anar afegint els espinaca fins que aquests vagin reduint el seu tamany.
+
+4.  Un cop s'hagi reduit, afegim la nata i barrejem.
+
+5.  Afegim els formatges.En cas que sigui massa densa, afegim llet.
+
+6.  Un cop ven integrat, passem la barreja al recipoent del forn i afegim la mozarella.
+
+7.  180°c fins que eatigui doradet-- uns 10- 15 min.
+
+
+
+
+# Amanida tèbia de moniato, poma verda, ruca i nous
+
+**Ingredients**
+
+1. 2 Moniatos
+2. Ruca
+3. 1 poma verda
+4. Formatge de cabra
+5. Nous torrades
+6. Mostassa, vinagre de poma i oli d'oliva.
+
+
+**Elaboració**
+
+* Talla els moniatos a daus i rosteix-los.
+* Prepara una vinagreta amb mostassa, vinagre i oli.
+* Barreja la ruca anb la poma i el monyato rebi.
+* Acaba amb formatge de cabra nous.
+
+
+# Huevos benedict-Salsa Holandesa
+
+**Ingredients**
+
+Per fer la sala holandesa
+
+- 180 g de mantequilla 
+
+- 2 yemas de huevos 
+
+- 4 g de agua 
+
+- 3 ml de zumo de limón 
+
+- Pizca de azúcar 
+
+- Pizca de sal
+
+Per fer els huevos benedict
+
+* 1 english muffin
+
+* Salsa holandesa
+
+* Bacon crujiente
+
+* 1 huevo pochado
+
+* Cebollino fresco
+
+
+**Elaboracio**
+
+SALSA HOLANDESA
+
+En un bol colocado sobre dos dedos de agua en ebullición en una cacerola, añade las yemas de huevo y bátelas 30 segundos.
+
+Añade el azúcar blanco, el agua, el zumo de limón y la sal. Incorpora todos los ingredientes y bate la mezcla, fuera del calor, durante 2 minutos. 
+
+Coloca el bol de nuevo sobre la cacerola, y ve añadiendo la mantequilla poco a poco, mientras bates con unas varillas. 
+
+Continúa batiendo hasta que consigas la consistencia deseada. Resérvala en un termo.
+
+
+HUEVOS BENEDICT
+
+Casca el huevo en un colador y escurre la clara líquida.
+
+5 segundos después, transfiere el huevo a un bol.
+
+Pon agua en un cazo a hervir. Justo antes de que llegue a ebullición, añade un chorrito de vinagre y dale un par de vueltas con una cuchara.
+
+Añade el huevo en el centro y déjalo cocinar de 2 a 3 minutos.
+
+# Amanida tebia de moniato, poma verda, ruca i ametlles
+
+**Ingredients**
+
+- 2 Moniatos
+- Ruca
+- 1 poma verda
+- Formatge de cabra
+- Ametlles torrades
+- Mostassa, vinagre de poma i oli d'oliva
+
+
+**Preparacio**
+
+1. Talla els moniatos a daus i rosteix-los.
+   2. Prepara una vinagreta amb mostassa, vinagre i oli.
+      3. Barreja la ruca amb la poma laminada i el moniato encara tebi.
+	 4. Acaba amb formatge de cabra, ametlles i alguna cosa mes que no esta escrita.
+
+
+
+# Cinnamon Rolls
+
+**Ingredients**
+
+
+# Tartalet
+
+**Part del final**
+
+- Posa 4 ous grans, 2-3 cullerades soperes de farina uns 35 ml de llet, tres cullerades soperes de natai truitura. Afegeix salt, i una mica de pebre si vols enfadar la nuria. que es trituri molt be i vigilar amb la farina (no s'haria de fer grumulls).
+- Barrejar els ingredients a dins del pot amb tot truiturat (sense tritura)
+- Preparar els motlles amb paper de forn. 1 pels 2.
+- Abocar:i la barreja i acabar:o amb formatge de cabra i/o ratllat.
+- Al forn mitja hora.
+
+
+
+
+# Coca de focaccia d'olives amb salmó, tàperes i crema agra
+
+**Ingredients**
+
+- Focaccia d'olives.
+- Salmó marinat o fumat.
+- Tàperes.
+- Crema agra.
+- Cibulet.
+- Caviar de truita.
+
+**Elaboració**
+
+1. Preparar la focaccia d'olives i coure-la al forn fins que estigui feta.
+2. Deixar-la refredar lleugerament i tallar-la en porcions.
+3. Preparar el salmó marinat o fumat.
+4. Untar la base de la focaccia amb una capa de crema agra.
+5. Repartir-hi el salmó per sobre.
+6. Afegir les tàperes i el cibulet picat.
+7. Acabar amb una mica de caviar de truita repartit per sobre.
+
+
+# Coca de focaccia de farigola i avellanes amb espàrrecs, albergínia escalivada i ruca
+
+**Ingredients**
+
+- Focaccia de farigola.
+- 800 g de farina normal.
+- 450-500 ml d'aigua.
+- 25 g de llevat.
+- 80 ml d'oli d'oliva.
+- Sucre.
+- Sal.
+- Espàrrecs.
+- Albergínia escalivada.
+- Avellanes.
+- Ruca.
+
+**Elaboració**
+
+1. Preparar la massa de la focaccia barrejant la farina amb l'aigua, el llevat, l'oli d'oliva, una mica de sucre i sal.
+2. Treballar la massa fins que quedi homogènia i deixar-la fermentar.
+3. Estendre la massa en una safata de forn (preferiblement una safata d'alumini).
+4. Afegir-hi els ingredients que vulguem coure, com els espàrrecs i les verdures.
+5. Coure la focaccia al forn fins que estigui feta i daurada.
+6. Un cop cuita, acabar-la amb les avellanes i la resta d'ingredients frescos.
+7. Incorporar-hi l'albergínia escalivada i la ruca.
+8. Servir-la acabada de preparar.
+
+
+# Entrepà de cua de bou guisada amb cacauets torrats
+
+**Ingredients**
+
+- Pa tipus Viena o mollete.
+- Cua de bou guisada i desossada.
+- Cacauets torrats.
+- Salsa del guisat.
+- Sal.
+
+**Elaboració**
+
+1. Preparar la cua de bou guisada amb vi negre fins que la carn estigui ben tendra.
+2. Desossar la cua i reservar-ne la carn juntament amb una mica de la salsa del guisat.
+3. Escalfar la carn en una paella o al forn.
+4. Obrir el pa i escalfar-lo lleugerament.
+5. Omplir l'entrepà amb la cua de bou calenta.
+6. Afegir-hi els cacauets torrats per sobre.
+7. Acabar amb una mica de la salsa del guisat i ajustar de sal.
+8. Tancar l'entrepà i servir calent.
+
+
+# Entrepà de pastrami amb maionesa tàrtara
+
+**Ingredients**
+
+- Pa per a entrepà.
+- Pastrami.
+- Maionesa.
+- Ou.
+- Cogombrets en vinagre.
+- Tàperes.
+- Ceba.
+- Mostassa.
+- Julivert.
+- Sal i pebre.
+
+**Elaboració**
+
+1. Preparar la maionesa tàrtara barrejant la maionesa amb els cogombrets, les tàperes, la ceba i el julivert, tot prèviament picat.
+2. Afegir-hi una mica de mostassa i ajustar de sal i pebre.
+3. Tallar el pastrami al moment de preparar l'entrepà.
+4. Escalfar lleugerament el pastrami.
+5. Obrir el pa i untar-ne la base amb una bona capa de maionesa tàrtara.
+6. Col·locar-hi el pastrami calent.
+7. Acabar amb una mica més de salsa si cal i tancar l'entrepà.
+
+
+# Brioix burger amb steak tàrtar de vaca
+
+**Ingredients**
+
+- Pa de Viena o brioix.
+- Carn de vaca de qualitat per preparar steak tàrtar.
+- Rovell d'ou.
+- Mostassa.
+- Tàperes.
+- Cogombrets en vinagre.
+- Ceba.
+- Salsa Worcestershire.
+- Oli d'oliva.
+- Sal i pebre.
+
+**Elaboració**
+
+1. Preparar l'steak tàrtar tallant la carn de vaca a ganivet en trossos molt petits.
+2. Picar finament les tàperes, els cogombrets i la ceba.
+3. Barrejar la carn amb el rovell d'ou, la mostassa, les tàperes, els cogombrets i la ceba.
+4. Amanir amb unes gotes de salsa Worcestershire, oli d'oliva, sal i pebre.
+5. Barrejar-ho tot fins a obtenir un steak tàrtar homogeni.
+6. Obrir el pa de Viena o brioix i torrar-lo lleugerament.
+7. Col·locar-hi l'steak tàrtar i donar-li forma de burger.
+8. Servir immediatament.
+
+
+# Croissant amb burrata, salsa pesto i ruca
+
+**Ingredients**
+
+- Croissants.
+- Burrata.
+- Salsa pesto.
+- Ruca.
+
+**Elaboració**
+
+1. Obrir els croissants longitudinalment.
+2. Preparar o tenir a punt la salsa pesto.
+3. Untar la base del croissant amb una mica de pesto.
+4. Obrir la burrata amb les mans i repartir-la per sobre del pesto.
+5. Afegir-hi la ruca fresca.
+6. Acabar amb una mica més de salsa pesto.
+7. Tancar el croissant i servir.
+
+
+# Mallorquí de brioix amb sobrassada i formatge Maó
+
+**Ingredients**
+
+Per al brioix:
+
+- 1 kg de farina.
+- 150 g de sucre.
+- 100 ml d'aigua.
+- 6 ous.
+- 200 g de mantega.
+- 25 g de sal.
+- 25 g de llevat.
+
+Per al farcit:
+
+- Sobrassada.
+- Formatge Maó.
+
+**Elaboració**
+
+1. Barrejar la farina amb el sucre, l'aigua, els ous i el llevat.
+2. Treballar la massa fins que comenci a agafar consistència.
+3. Incorporar la mantega cap al final de l'amassat.
+4. Afegir-hi la sal i continuar treballant la massa fins que quedi fina i homogènia.
+5. Deixar fermentar la massa fins que augmenti de volum.
+6. Dividir la massa i donar-li forma de brioix.
+7. Deixar fermentar novament i coure al forn fins que estigui daurat i fet per dins.
+8. Obrir el brioix i repartir-hi la sobrassada.
+9. Afegir-hi el formatge Maó.
+10. Tancar l'entrepà i servir-lo, lleugerament escalfat si es vol que el formatge comenci a fondre's.
+
+*També es pot preparar amb pa de Mallorca o ensaïmada, tal com proposaven al taller.*
+
+
+# Barrot de xocolata amb oli d'oliva i sal
+
+**Ingredients**
+
+- Xocolata.
+- Oli d'oliva verge extra.
+- Sal en escates.
+
+**Elaboració**
+
+1. Fondre la xocolata suaument al bany maria o al microones.
+2. Preparar un motlle o una superfície amb paper de forn.
+3. Estendre la xocolata formant una capa amb el gruix desitjat.
+4. Afegir-hi un raig d'oli d'oliva verge extra.
+5. Repartir-hi una mica de sal en escates per sobre.
+6. Deixar refredar fins que la xocolata s'endureixi completament.
+7. Tallar-la o trencar-la en porcions irregulars i servir.
+
+
+
+# Baguette
+
+**Ingredients**
+
+- 665 grs de farina de forza.( a poder ser del bonpreu de la marca harimsa)
+
+- 11.2 grs de salt.
+- 1.5 grs de llevadura.
+- 511 grs de aigua
+
+**Elaboració**
+
+1. Berrajar-ho tot
+2. Deixar-ho repossar 12 hores.
+3. Fer Bagette (en cas de fer baguettes individuals haurien de ser de uns 110 grs cadasacunat
+)
