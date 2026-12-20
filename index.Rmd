@@ -4,14 +4,14 @@ subtitle: "Plates we can cook together"
 author:
   name: "Nil & Núria"
 output:
+  pdf_document:
+    toc: true
   html_document: 
     toc: true
     toc_float:
       collapsed: false
       smooth_scroll: true
     number_sections: true
-  pdf_document:
-    toc: true
  
 urlcolor: blue
 linkcolor: blue
@@ -1141,7 +1141,49 @@ Añade el huevo en el centro y déjalo cocinar de 2 a 3 minutos.
 
 ## Cinnamon Rolls
 
-**Ingredients**
+- **Temps de preparació:** 1 h 40 min
+- **Temps de cocció:** 25 min
+- **Temps total:** 2 h 5 min
+- **Rendiment:** 10–12 rotllos
+
+### Ingredients
+
+#### Massa
+- 344 g de farina de rebosteria/tot ús (tamisada o mesurada amb cullera i allisada), més una mica extra si cal
+- 50 g de sucre blanc
+- 1/2 culleradeta de sal (aprox. 3 g)
+- 180 ml de llet sencera
+- 43 g de mantega sense sal
+- 2 i 1/4 culleradetes de llevat instantani (1 sobre estàndard, aprox. 7 g)
+- 1 ou gran, a temperatura ambient
+
+#### Farciment
+- 43 g de mantega sense sal, molt estovada a temperatura ambient
+- 67 g de sucre morè (clar o fosc), ben premsat
+- 1 cullerada de canyella molta (aprox. 7–8 g)
+
+#### Glaçat de formatge crema
+- 113 g de formatge crema en bloc (matèria grassa completa), a temperatura ambient
+- 28 g de mantega sense sal, a temperatura ambient
+- 80 g de sucre llustre
+- 1 culleradeta d'extracte pur de vainilla (aprox. 5 ml)
+
+### Elaboració
+
+1. **Preparar la massa:** Barreja la farina, el sucre i la sal en un bol gran i reserva-ho.
+2. **Activar el llevat:** Combina la llet i la mantega en un recipient apte per a microones o cassó i escalfa-ho fins que la mantega es fongui i la mescla sigui tèbia al tacte (uns 43 °C, mai més calenta). Incorpora el llevat batent fins que es dissolgui.
+3. **Barrejar i pastar:** Aboca la mescla líquida sobre els ingredients secs, afegeix l'ou i remena amb una espàtula robusta, cullera de fusta o batedora de peu amb pala a velocitat mitjana fins que es formi una massa tova.
+4. **Pastat a mà i repòs:** Passa la massa a una superfície lleugerament enfarinada i pasta-la amb les mans enfarinades durant 3–5 minuts (ha de quedar tova i una mica enganxosa, no dura). Deixa-la reposar breument segons calgui (uns 10 minuts).
+5. **Estirar i farcir:** Estira la massa en un rectangle d'uns 36 × 20 cm. Estén-hi la mantega estovada per sobre, barreja el sucre morè amb la canyella i reparteix-ho uniformement.
+6. **Enrotllar i tallar:** Enrotlla la massa formant un cilindre d'uns 35 cm. Talla'l en 10–12 porcions iguals amb un ganivet ben esmolat i col·loca-les en un motlle rodó de 23–25 cm, motlle de pastís o motlle quadrat lleugerament untat.
+7. **Fermentació:** Cobreix el motlle amb paper d'alumini o film transparent i deixa que els rotllos doblin el volum en un lloc càlid i sense corrents d'aire (uns 60–90 minuts, o amb el truc del forn tebi 
+apagat[^Truc]).
+
+[^Truc]:Precalenta el fors a 65º després apaga'l immediatament. Espera uns minuts i posa els cinamons a dins del fors amb la porta oberta. Al cap de 30 minuts tanca la porta del forn i, se finní.
+
+
+8. **Enfornar:** Retira el motlle si era dins del forn i preescalfa'l a 190 °C. Cou-los uns 25 minuts fins que estiguin lleugerament daurats.
+9. **Glaçat:** Bat el formatge crema, la mantega, el sucre llustre i la vainilla fins a obtenir una crema suau. Estén-lo o ruixa'l per sobre dels rotllos encara tèbis i serveix.
 
 \pagebreak
 
