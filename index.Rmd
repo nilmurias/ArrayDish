@@ -4,8 +4,6 @@ subtitle: "Plates we can cook together"
 author:
   name: "Nil & Núria"
 output:
-  pdf_document:
-    toc: true
   html_document: 
     toc: true
     toc_float:
@@ -619,6 +617,7 @@ linkcolor: blue
 
 # Carns, aviram i marisc
 
+
 ## [Pollo a la Mostaza](https://youtube.com/shorts/sG14ctN1bu8?is=8XNgWnzLISDrCPaM) {#sec:Pollo_Mostaza}
 
 **Ingredientes**
@@ -874,6 +873,30 @@ Ingredients Salsa
 \pagebreak
 
 # Pa, coques i entrepans
+
+## Pizza
+
+**Ingredients**
+
+- 1 KG Farina de Força.
+- 650 g d'aigua (la recepte diu freda però jo li poso normal).
+- 25 grs de salt.
+- 3 grs de llevadura fresca.
+
+
+
+**Elaboració**
+
+1. Ho barrejem tot amb un recipient. 
+2. Amassem una miqueta amb la mà fins que no quedi res de farina.
+3. Un cop no quedi re de farina, ho deixem reposar 10 minuts.
+4. Amassem una mica més (fem uns plegues d'aquells) --menys de 5 minuts i tapem i dexem reposar 20 minuts més.
+
+5. Bolejem la massa amb rodones de 250 grs.
+
+6. Reposar 1 hora a temperatura ambient i 24 amb nevera.
+
+\pagebreak
 
 ## Baguette
 
