@@ -340,6 +340,7 @@ linkcolor: blue
 ## Espaguetis negres
 
 **Ingredients**
+
 * Espaguetis negres
 * Ceba (per al sofregit)
 * Calamars (aprox. 2 safates de les que venen fetes per a 3 persones, o a ull)
@@ -348,12 +349,13 @@ linkcolor: blue
 * Oli / sal (no s'hi afegeix pastilla de brou)
 
 **Elaboració**
-* Preparar un sofregit només de ceba, sense tomàquet.
-* Afegir-hi els calamars perquè es coguin (triguen una mica més que les gambes).
-* Coure els espaguetis negres en una olla a part.
-* Quan els calamars estiguin cuits, incorporar-hi les gambetes, que es fan de seguida.
-* Al final, rematar amb un raig de crema de llet perquè la salsa quedi espessa i sense pastilla de brou.
-* Barrejar-ho tot (o servir la salsa amb els espaguetis escorreguts) i ajustar al gust[span_0](start_span)[span_0](end_span).
+
+1. Preparar un sofregit només de ceba, sense tomàquet.
+2. Afegir-hi els calamars perquè es coguin (triguen una mica més que les gambes).
+3. Coure els espaguetis negres en una olla a part.
+4. Quan els calamars estiguin cuits, incorporar-hi les gambetes, que es fan de seguida.
+5. Al final, rematar amb un raig de crema de llet perquè la salsa quedi espessa i sense pastilla de brou.
+6. Barrejar-ho tot (o servir la salsa amb els espaguetis escorreguts) i ajustar al gust.
 
  
 \pagebreak
